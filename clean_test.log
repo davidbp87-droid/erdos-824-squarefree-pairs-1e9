@@ -1,0 +1,9 @@
+chunk 0 [1,1000000] Q=607926 cumQ=607926 maxsig=3096576
+X=1000000 Q=607926 hprime=6897233 distinct_sigma=212360 max_fiber=379 max_sigma=3096576
+X=1000000 Q=607926 hprime=6897233 distinct_sigma=212360 max_fiber=379 max_sigma=3096576
+brute factorisation X=1000 PASS (Q=608,h'=791)
+additive divisor sieve X=10^6 PASS (607926, 6897233, 212360, 379, 3096576)
+table consistency PASS 7 rows
+negative controls PASS (mutated h', mutated Q rejected)
+ALL PASS
+ALL PASS
