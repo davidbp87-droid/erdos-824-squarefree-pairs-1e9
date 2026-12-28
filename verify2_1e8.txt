@@ -1,0 +1,1 @@
+X=100000000 Q=60792694 hprime=2680250126 distinct_sigma=17723104 max_fiber=3932 max_sigma=337913856
